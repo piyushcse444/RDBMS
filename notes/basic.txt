@@ -1,0 +1,2 @@
+1) dbms -> store data as a file, no relation b/w files, msaccess dbase, 
+   rdbms -> store data as table, relationship b/w table via keys, oracle.postgres, sql
